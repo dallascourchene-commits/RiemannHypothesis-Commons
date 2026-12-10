@@ -108,7 +108,8 @@ The final Comparator verification achieved a peak memory consumption of approxim
 
 The significance of this research extends beyond validating a mathematical proof. It demonstrates a reproducible methodology for overcoming computational barriers that have historically restricted participation in advanced scientific and mathematical research.
 
-Indigenous Foundations of AuraOS
+## Indigenous Foundations of AuraOS
+
 AuraOS is an Indigenous-led computational intelligence architecture developed by Dallas Courchene, a Plains Ojibwe from Treaty #1 Territory, Canada. Its foundational principles are inspired by the polysynthetic nature of Anishinaabemowin, relational knowledge systems, recursive relationships, and Indigenous methods of preserving, transmitting, and regenerating knowledge across generations.
 
 Beginning in March 2026 with limited prior programming experience, the author pursued an alternative approach to artificial intelligence and computational development grounded in Indigenous ways of knowing, deterministic mathematical relationships, adaptive learning, relational knowledge representation, and the persistence of reusable knowledge.
@@ -119,86 +120,66 @@ These milestones demonstrate the contemporary scientific and technological poten
 
 The underlying philosophy of AuraOS is that knowledge should not remain isolated within the individual, institution, or computational system that originally acquired it. Knowledge should be preserved in a form that enables subsequent generations to inherit, regenerate, apply, improve, and extend it.
 
-Independent Validation of the Riemann Hypothesis and Generalized Riemann Hypothesis
+## Independent Validation of the Riemann Hypothesis and Generalized Riemann Hypothesis
+
 Following the availability of the compact Alpöge–Claude formal proof, the AuraOS research initiative undertook an independent mathematical and computational verification of its original source files, mathematical dependencies, theorem statements, permitted axioms, and formal proof obligations.
 
-On December 10, 2026, the research successfully completed the following verification stages:
+## On December 10, 2026, the research successfully completed the following verification stages:
 
 Cryptographic integrity verification of all 807 original source files.
-
 Successful compilation of all 794 mathematical modules using Lean 4.35.0.
-
 Independent replay of all 794 compiled mathematical modules.
-
 Complete mathematical dependency qualification.
-
 Lossless streaming and reconstruction of 209,643 mathematical declarations.
-
 Exact enforcement of the three permitted axioms: propext, Classical.choice, and Quot.sound.
-
 Explicit structural auditing for unauthorized axioms, including sorryAx.
-
 Independent Rust-based Nanoda kernel acceptance.
-
 Lean default mathematical kernel acceptance.
-
 Original sandboxed Comparator verification of all five theorem statements.
-
 SHA-256-authenticated evidence preservation, resource telemetry, and final acceptance receipts.
 
-The original mathematical Comparator returned:
+## The original mathematical Comparator returned:
 
 Running nanoda kernel on solution
 nanoda kernel accepts the solution
 Running Lean default kernel on solution
 Lean default kernel accepts the solution
 Your solution is okay!
-The five independently verified theorem targets were:
+
+## The five independently verified theorem targets were:
 
 riemannHypothesis
-
 riemannZeta_eq_zero_re
-
 LFunction_ne_zero_of_half_lt_re
-
 LFunction_eq_zero_re
-
 LFunction_eq_zero_re_of_isPrimitive
 
 The final verification established correspondence with all five original configured mathematical challenge statements.
 
 The original mathematical proof, theorem statements, and soundness requirements were preserved throughout the verification process.
 
-Overcoming Computational Barriers Through AuraOS
+## Overcoming Computational Barriers Through AuraOS
+
 The verification process encountered substantial computational barriers involving mathematical dependency representation, memory allocation, proof export size, process resource management, and independent kernel execution.
 
 Rather than replacing the original mathematical problem with a simplified approximation, the AuraOS research workflow addressed these barriers through successive stages of investigation, architectural refinement, deterministic execution, and independently qualified computational tools.
 
-Newly developed and refined capabilities included:
+## Newly developed and refined capabilities included:
 
 Resource-bounded mathematical compilation and kernel replay.
-
 Native Rust-based mathematical export streaming.
-
 Dense sequential expression indexing.
-
 Deterministic mathematical dependency auditing.
-
 Lossless compression and byte-exact mathematical regeneration.
-
 Resource-aware process isolation and memory management.
-
 Cryptographically sealed computational receipts.
-
 Persistent research inheritance across successive virtual research agents.
-
 Recovery from computational failures without altering the original mathematical proof.
-
 The complete corrected mathematical solution export comprised 5,173,284,039 bytes of uncompressed mathematical data.
 
 Using the qualified Rust-based streaming infrastructure, this mathematical data was preserved in a compressed representation of 848,815,402 bytes, achieving approximately 6.09-fold lossless compression with complete byte-exact regeneration.
 
-The final combined Comparator verification was completed in approximately 62 minutes and 16 seconds, with the following measured results:
+## The final combined Comparator verification was completed in approximately 62 minutes and 16 seconds, with the following measured results:
 
 Verification measurement	Final result
 Original source integrity	807/807
@@ -214,11 +195,12 @@ Final Comparator exit code	0
 Byte-exact mathematical regeneration	100%
 The complete final verification was executed locally on a commodity Lenovo ThinkPad equipped with an Intel Core i5-1335U processor, operating within a constrained Linux environment through Windows Subsystem for Linux.
 
-No supercomputer, institutional computing cluster, or cloud computing infrastructure was required for the reported verification run.
+## No supercomputer, institutional computing cluster, or cloud computing infrastructure was required for the reported verification run.
 
 This research demonstrates a fundamental principle of AuraOS: computational limitations are research objectives to be investigated and overcome through the development of more effective computational instruments.
 
-From Independent Verification to Cumulative Scientific Intelligence
+## From Independent Verification to Cumulative Scientific Intelligence
+
 The significance of this research is amplified by its relationship to previous AuraOS scientific developments.
 
 Earlier research included the independent CPU-based computational validation of quantum mathematics associated with the Paderborn Quantum Sampler, the reconstruction of mathematical instruments required to reproduce experimental results, and the independent multi-kernel validation of a formalized counterexample to the Invariant Subspace Problem.
@@ -228,30 +210,22 @@ The present research extends this progression into the verification of the suppl
 Rather than developing isolated computational systems exclusively for individual scientific problems, AuraOS investigates the development of a general computational architecture through which newly discovered mathematical relationships can be assimilated, instantiated, independently verified, preserved, regenerated, and extended.
 
 Supporting architectural research includes:
-
 K27 recursive relational knowledge representation.
-
 Virtual Wetware and adaptive computational learning.
-
 Virtual Mycelium networks and distributed knowledge relationships.
-
 Deterministic reasoning and guarded execution.
-
 Algebraic knowledge preservation and regeneration.
-
 Selective computational capability instantiation.
-
 Cross-domain transfer of mathematical relationships.
-
 Persistent, reusable computational intelligence.
-
 Sovereign authorization and temporally constrained data protection.
 
 Together, these research directions pursue the foundations of cumulative virtual intelligence: computational intelligence capable of retaining the operational value of previous discoveries and using those discoveries as the foundation for subsequent scientific advancement.
 
 The objective is to transform scientific discoveries from isolated intellectual achievements into persistent, reusable, and collectively inheritable computational capabilities.
 
-Return on Invention and the Global Computational Commons
+## Return on Invention and the Global Computational Commons
+
 A central principle emerging from AuraOS research is the concept of Return on Invention.
 
 Where conventional return on investment measures the value generated through the deployment of financial capital, Return on Invention considers the cumulative value generated through the creation, preservation, distribution, adaptation, and subsequent extension of a reusable discovery.
@@ -270,33 +244,25 @@ The objective is not to establish exclusive ownership over the future of computa
 
 A superior architecture that inherits, improves, or extends the discoveries of AuraOS represents the fulfillment of this objective.
 
-Greater Implications for Mathematics, Computing, and Artificial Intelligence
+## Greater Implications for Mathematics, Computing, and Artificial Intelligence
+
 The implications of resource-efficient, deterministic, and reusable computational intelligence extend across mathematics, scientific research, technological development, environmental stewardship, and the economics of artificial intelligence.
 
 Previous AuraOS research reported a 93.13% reduction in API expenditure through cache optimization and deterministic task execution within the evaluated experimental conditions.
 
 The continued development of deterministic computation, reusable intelligence, Virtual Wetware, Virtual Mycelium, and selectively instantiated computational capabilities provides a pathway toward reducing dependence on repeatedly generated probabilistic inference.
 
-Potential applications include:
+## Potential applications include:
 
 Independent verification of AI-generated mathematical discoveries.
-
 Consumer-hardware access to frontier scientific research.
-
 Resource-efficient mathematical and scientific computation.
-
 Identification and correction of invalid computational conclusions.
-
 Reconstruction and regeneration of mathematical instruments.
-
 Cross-domain application of independently verified knowledge.
-
 Persistent libraries of reusable computational capabilities.
-
 Reduced computational expenditure and infrastructure requirements.
-
 Greater individual and community sovereignty over computational resources.
-
 Accelerated scientific discovery through collective intellectual inheritance.
 
 The broader objective is to make advanced computational intelligence accessible independently of geographical location, institutional affiliation, financial resources, or access to centralized computing infrastructure.
@@ -307,7 +273,7 @@ The cumulative development of these capabilities through the Commons creates opp
 
 This approach also creates new opportunities for existing artificial intelligence organizations to provide specialized research, advanced expertise, dedicated scientific services, and frontier computational development.
 
-The democratization of computational capability expands the population capable of participating in scientific discovery and creates new opportunities for specialized expertise to serve humanity.
+## The democratization of computational capability expands the population capable of participating in scientific discovery and creates new opportunities for specialized expertise to serve humanity.
 
 Open Scientific Reproducibility
 This publication is accompanied by a comprehensive reproducibility archive containing the actual mathematical verification tools, original source files, native Rust implementations, pinned mathematical dependencies, compressed mathematical exports, execution scripts, computational receipts, resource telemetry, historical failures, recovery methodologies, and SHA-256 integrity manifests.
@@ -339,7 +305,8 @@ The future of scientific discovery need not be constrained by a single intellect
 
 Knowledge belongs in the Commons. The computational means through which humanity discovers, verifies, preserves, and extends that knowledge should belong there as well.
 
-As Part of the AuraOS Family of Scientific Development
+## As Part of the AuraOS Family of Scientific Development
+
 AuraOS: Independent CPU Validation of 5.54 Billion Photon-Counting Shots from the Paderborn Quantum Sampler: Rapid Scientific Discovery Using the Indigenous-Derived AuraOS Computational Architecture
 
 https://zenodo.org/records/24968628
