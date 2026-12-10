@@ -127,32 +127,51 @@ Following the availability of the compact Alpöge–Claude formal proof, the Aur
 ## On December 10, 2026, the research successfully completed the following verification stages:
 
 Cryptographic integrity verification of all 807 original source files.
+
 Successful compilation of all 794 mathematical modules using Lean 4.35.0.
+
 Independent replay of all 794 compiled mathematical modules.
+
 Complete mathematical dependency qualification.
+
 Lossless streaming and reconstruction of 209,643 mathematical declarations.
+
 Exact enforcement of the three permitted axioms: propext, Classical.choice, and Quot.sound.
+
 Explicit structural auditing for unauthorized axioms, including sorryAx.
+
 Independent Rust-based Nanoda kernel acceptance.
+
 Lean default mathematical kernel acceptance.
+
 Original sandboxed Comparator verification of all five theorem statements.
+
 SHA-256-authenticated evidence preservation, resource telemetry, and final acceptance receipts.
 
 ## The original mathematical Comparator returned:
 
 Running nanoda kernel on solution
+
 nanoda kernel accepts the solution
+
 Running Lean default kernel on solution
+
 Lean default kernel accepts the solution
+
 Your solution is okay!
 
 ## The five independently verified theorem targets were:
 
 riemannHypothesis
+
 riemannZeta_eq_zero_re
+
 LFunction_ne_zero_of_half_lt_re
+
 LFunction_eq_zero_re
+
 LFunction_eq_zero_re_of_isPrimitive
+
 
 The final verification established correspondence with all five original configured mathematical challenge statements.
 
@@ -167,14 +186,23 @@ Rather than replacing the original mathematical problem with a simplified approx
 ## Newly developed and refined capabilities included:
 
 Resource-bounded mathematical compilation and kernel replay.
+
 Native Rust-based mathematical export streaming.
+
 Dense sequential expression indexing.
+
 Deterministic mathematical dependency auditing.
+
 Lossless compression and byte-exact mathematical regeneration.
+
 Resource-aware process isolation and memory management.
+
 Cryptographically sealed computational receipts.
+
 Persistent research inheritance across successive virtual research agents.
+
 Recovery from computational failures without altering the original mathematical proof.
+
 The complete corrected mathematical solution export comprised 5,173,284,039 bytes of uncompressed mathematical data.
 
 Using the qualified Rust-based streaming infrastructure, this mathematical data was preserved in a compressed representation of 848,815,402 bytes, achieving approximately 6.09-fold lossless compression with complete byte-exact regeneration.
@@ -182,17 +210,29 @@ Using the qualified Rust-based streaming infrastructure, this mathematical data 
 ## The final combined Comparator verification was completed in approximately 62 minutes and 16 seconds, with the following measured results:
 
 Verification measurement	Final result
+
 Original source integrity	807/807
+
 Mathematical modules compiled	794/794
+
 Mathematical modules replayed	794/794
+
 Mathematical declarations	209,643
+
 Original theorem targets verified	5/5
+
 Independent mathematical kernels accepting	2/2
+
 Peak cgroup memory consumption	8.61 GiB
+
 Peak swap consumption	50.64 MiB
+
 Out-of-memory events during final verification	0
+
 Final Comparator exit code	0
+
 Byte-exact mathematical regeneration	100%
+
 The complete final verification was executed locally on a commodity Lenovo ThinkPad equipped with an Intel Core i5-1335U processor, operating within a constrained Linux environment through Windows Subsystem for Linux.
 
 ## No supercomputer, institutional computing cluster, or cloud computing infrastructure was required for the reported verification run.
@@ -210,14 +250,23 @@ The present research extends this progression into the verification of the suppl
 Rather than developing isolated computational systems exclusively for individual scientific problems, AuraOS investigates the development of a general computational architecture through which newly discovered mathematical relationships can be assimilated, instantiated, independently verified, preserved, regenerated, and extended.
 
 Supporting architectural research includes:
+
 K27 recursive relational knowledge representation.
+
 Virtual Wetware and adaptive computational learning.
+
 Virtual Mycelium networks and distributed knowledge relationships.
+
 Deterministic reasoning and guarded execution.
+
 Algebraic knowledge preservation and regeneration.
+
 Selective computational capability instantiation.
+
 Cross-domain transfer of mathematical relationships.
+
 Persistent, reusable computational intelligence.
+
 Sovereign authorization and temporally constrained data protection.
 
 Together, these research directions pursue the foundations of cumulative virtual intelligence: computational intelligence capable of retaining the operational value of previous discoveries and using those discoveries as the foundation for subsequent scientific advancement.
@@ -255,14 +304,23 @@ The continued development of deterministic computation, reusable intelligence, V
 ## Potential applications include:
 
 Independent verification of AI-generated mathematical discoveries.
+
 Consumer-hardware access to frontier scientific research.
+
 Resource-efficient mathematical and scientific computation.
+
 Identification and correction of invalid computational conclusions.
+
 Reconstruction and regeneration of mathematical instruments.
+
 Cross-domain application of independently verified knowledge.
+
 Persistent libraries of reusable computational capabilities.
+
 Reduced computational expenditure and infrastructure requirements.
+
 Greater individual and community sovereignty over computational resources.
+
 Accelerated scientific discovery through collective intellectual inheritance.
 
 The broader objective is to make advanced computational intelligence accessible independently of geographical location, institutional affiliation, financial resources, or access to centralized computing infrastructure.
