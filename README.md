@@ -8,6 +8,8 @@ AuraOS RH-R10 demonstrates that large-scale formal mathematical verification can
 
 On December 10, 2026, the AuraOS research initiative successfully completed independent computational verification of the supplied compact Alpöge–Claude formal proof of the Riemann Hypothesis and Generalized Riemann Hypothesis for Dirichlet L-functions using a consumer-grade Lenovo ThinkPad.
 
+## Full Package to Reproduce Proof: https://github.com/dallascourchene-commits/RiemannHypothesis-Commons/releases/tag/Dataset
+
 ## Verified results
 
 | Qualification | Result |
